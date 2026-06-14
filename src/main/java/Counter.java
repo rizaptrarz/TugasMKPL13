@@ -47,4 +47,13 @@ public class Counter {
 		return count;
 	}
 	
+	public void doubleCount() {
+        multiplyBy(2);
+    }
+    
+    public boolean isCountOdd() {
+        return count % 2 != 0;
+    }
+
+	
 }
